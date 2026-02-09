@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "bootstrap": "^5.2.3",
+    "chai": "^4.3.7",
+    "mocha": "^10.2.0",
+    "react-bootstrap": "^2.7.4",
+    "react-dropzone": "^14.2.3",
+    "solc": "^0.8.19"
+  }
+}
